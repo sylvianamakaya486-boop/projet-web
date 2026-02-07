@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre équipe - Groupe La Passerelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/GS.ico" alt="Groupe La Passerelle" class="logo-img">
+                <span class="logo-text">Groupe La Passerelle KPRS</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li class="dropdown">
+                    <a href="#">Expertises <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="reseaux.html">Réseaux</a>
+                        <a href="donnee.html">Analyse de données</a>
+                        <a href="programmation.html">Programmation</a>
+                        <a href="bdd.html">Bases de données</a>
+                        <a href="securite.html">Sécurité</a>
+                    </div>
+                </li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-utils">
+                <button id="theme-toggle" class="theme-btn" title="Changer le thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="burger-menu" id="burger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="reseaux.html">Expertise Réseaux</a></li>
+                <li><a href="donnee.html">Expertise Analyse de données</a></li>
+                <li><a href="programmation.html">Expertise Programmation</a></li>
+                <li><a href="bdd.html">Expertise Bases de données</a></li>
+                <li><a href="securite.html">Expertise Sécurité</a></li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="legale.html">Mentions légales</a></li>
+                <li><a href="plan.html">Plan du site</a></li>
+                <li><a href="equipe.html" class="active">Notre équipe</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Notre équipe</h1>
+            <p class="page-subtitle">Rencontrez les experts passionnés qui font la force du Groupe La Passerelle</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="team-intro">
+                <h2>100 collaborateurs, une seule passion : l'excellence technologique</h2>
+                <p>Notre équipe est composée de professionnels expérimentés issus de différents horizons technologiques. Cette diversité d'expertises nous permet d'aborder chaque projet avec une vision complète et innovante.</p>
+                <p>Découvrez ci-dessous certains de nos experts, représentatifs des différentes compétences qui font la force de notre groupe.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="team-filters">
+                <button class="filter-btn active" data-department="all">Toute l'équipe</button>
+                <button class="filter-btn" data-department="direction">Direction</button>
+                <button class="filter-btn" data-department="developpement">Développement</button>
+                <button class="filter-btn" data-department="infrastructure">Infrastructure & Réseaux</button>
+                <button class="filter-btn" data-department="data">Data & IA</button>
+                <button class="filter-btn" data-department="securite">Sécurité</button>
+                <button class="filter-btn" data-department="consulting">Consulting</button>
+            </div>
+            
+            <div class="team-grid" id="team-container">
+                <!-- Membre 1 - Direction -->
+                <div class="team-member-card" data-department="direction">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="Sophie Martin">
+                        <div class="member-department">Direction</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">OBI-MONKA</h3>
+                        <p class="member-position">Président & Fondateur</p>
+                        <p class="member-bio">20 ans d'expérience dans le conseil en technologies. Diplômée de l'École Polytechnique, elle a fondé Groupe La Passerelle en 2010 avec la vision de créer une entreprise à l'avant-garde de l'innovation numérique.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Stratégie</span>
+                            <span class="skill-tag">Innovation</span>
+                            <span class="skill-tag">Gestion d'entreprise</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:s.martin@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Membre 2 - Direction -->
+                <div class="team-member-card" data-department="direction">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="KENGUE rodilène">
+                        <div class="member-department">Direction</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">KENGUE rodilène</h3>
+                        <p class="member-position">Directrice Technique</p>
+                        <p class="member-bio">Expert en architecture systèmes et cloud computing avec 15 ans d'expérience. Ancien CTO d'une scale-up, il dirige notre département technique et garantit l'excellence de nos solutions.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Architecture Cloud</span>
+                            <span class="skill-tag">DevOps</span>
+                            <span class="skill-tag">Management</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:t.dubois@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Membre 3 - Développement -->
+                <div class="team-member-card" data-department="developpement">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="PEMBA syliviana">
+                        <div class="member-department">Développement</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">PEMBA sylviana</h3>
+                        <p class="member-position">Lead Développeuse Full Stack</p>
+                        <p class="member-bio">Spécialiste JavaScript avec 8 ans d'expérience. Elle dirige notre équipe de développement frontend et est passionnée par les frameworks modernes et l'expérience utilisateur.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:l.moreau@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Membre 4 - Infrastructure -->
+                <div class="team-member-card" data-department="infrastructure">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="MAKAYA Aicha">
+                        <div class="member-department">Infrastructure</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">MAKAYA Aicha</h3>
+                        <p class="member-position">Architecte Réseaux Senior</p>
+                        <p class="member-bio">Expert certifié Cisco avec 12 ans d'expérience dans la conception et l'implémentation d'infrastructures réseau complexes. Il a réalisé plus de 50 déploiements majeurs pour nos clients.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Cisco</span>
+                            <span class="skill-tag">SD-WAN</span>
+                            <span class="skill-tag">Sécurité réseau</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:m.bernard@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Membre 5 - Data -->
+                <div class="team-member-card" data-department="data">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="NDINGOUE Annelia">
+                        <div class="member-department">Data & IA</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">MAKAYA juliana</h3>
+                        <p class="member-position">Directrice Innovation & Data Science</p>
+                        <p class="member-bio">PhD en informatique de l'Université de Stanford, spécialiste en IA et Big Data. Elle dirige notre département R&D et pilote nos projets les plus innovants en intelligence artificielle.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">Big Data</span>
+                            <span class="skill-tag">Python</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:c.laurent@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Membre 6 - Sécurité -->
+                <div class="team-member-card" data-department="securite">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="PAMBOU prisca">
+                        <div class="member-department">Sécurité</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">KOUKETANA ketura</h3>
+                        <p class="member-position">Responsable Cybersécurité</p>
+                        <p class="member-bio">Expert en sécurité offensive avec plus de 10 ans d'expérience en tests d'intrusion et audit de sécurité. Certifié OSCP et CEH, il dirige notre équipe de consultants en cybersécurité.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Pentesting</span>
+                            <span class="skill-tag">Forensique</span>
+                            <span class="skill-tag">ISO 27001</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:k.alami@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Membre 7 - Consulting -->
+                <div class="team-member-card" data-department="consulting">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="Julie Petit">
+                        <div class="member-department">Consulting</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">KOUKA christ</h3>
+                        <p class="member-position">Consultant Senior Transformation Digitale</p>
+                        <p class="member-bio">Spécialiste en accompagnement au changement et transformation digitale avec 10 ans d'expérience. Elle aide nos clients à définir et mettre en œuvre leur stratégie numérique.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Stratégie IT</span>
+                            <span class="skill-tag">Change Management</span>
+                            <span class="skill-tag">Conduite du changement</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:j.petit@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Membre 8 - Développement -->
+                <div class="team-member-card" data-department="developpement">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="Antoine Roche">
+                        <div class="member-department">Développement</div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">MAKAYA Gildas </h3>
+                        <p class="member-position">Architect Logiciel</p>
+                        <p class="member-bio">Expert en architecture logicielle et microservices avec 9 ans d'expérience. Il conçoit les architectures robustes et évolutives qui garantissent la qualité de nos applications.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Microservices</span>
+                            <span class="skill-tag">API Design</span>
+                            <span class="skill-tag">Java/Spring</span>
+                        </div>
+                        <div class="member-contact">
+                            <a href="mailto:a.roche@groupe-la-passerelle.fr" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="#" class="contact-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn btn-secondary" id="load-more-members">Voir plus de membres</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section team-stats-section">
+        <div class="container">
+            <h2 class="section-title">Notre équipe en chiffres</h2>
+            
+            <div class="team-stats-grid">
+                <div class="team-stat-card">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Collaborateurs</div>
+                    <p>Experts passionnés répartis sur 3 sites en France</p>
+                </div>
+                
+                <div class="team-stat-card">
+                    <div class="stat-number">15</div>
+                    <div class="stat-label">Nationalités</div>
+                    <p>Une diversité culturelle qui enrichit notre créativité</p>
+                </div>
+                
+                <div class="team-stat-card">
+                    <div class="stat-number">40%</div>
+                    <div class="stat-label">Femmes</div>
+                    <p>Engagés pour la parité dans le secteur tech</p>
+                </div>
+                
+                <div class="team-stat-card">
+                    <div class="stat-number">35</div>
+                    <div class="stat-label">Ans de moyenne d'âge</div>
+                    <p>L'équilibre parfait entre expérience et innovation</p>
+                </div>
+                
+                <div class="team-stat-card">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Certifications</div>
+                    <p>Des compétences reconnues et certifiées</p>
+                </div>
+                
+                <div class="team-stat-card">
+                    <div class="stat-number">85%</div>
+                    <div class="stat-label">Formation continue</div>
+                    <p>De nos collaborateurs formés chaque année</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section team-values-section">
+        <div class="container">
+            <h2 class="section-title">Notre culture d'entreprise</h2>
+            
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Collaboration</h3>
+                    <p>Nous favorisons le travail d'équipe et le partage des connaissances. Chaque projet est l'occasion d'apprendre des autres et de progresser ensemble.</p>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>Nous encourageons la créativité et l'expérimentation. Chaque collaborateur peut proposer de nouvelles idées et méthodes de travail.</p>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Formation continue</h3>
+                    <p>Nous investissons dans le développement des compétences de nos équipes avec un budget formation annuel et des sessions de partage régulières.</p>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Équilibre vie pro/perso</h3>
+                    <p>Nous croyons en l'importance de l'équilibre et proposons du télétravail flexible, des horaires aménagés et un environnement de travail bienveillant.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Vous souhaitez rejoindre notre équipe ?</h2>
+                <p>Nous recherchons constamment de nouveaux talents passionnés par la technologie. Découvrez nos offres d'emploi et postulez pour faire partie de l'aventure Groupe La Passerelle.</p>
+                <a href="recrutement.html" class="btn btn-primary btn-large">Voir nos offres d'emploi</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Groupe La Passerelle</h3>
+                    <p>Votre partenaire de confiance pour la transformation numérique de votre entreprise.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="presentation.html">Présentation</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Expertises</h3>
+                    <ul>
+                        <li><a href="reseaux.html">Réseaux</a></li>
+                        <li><a href="donnee.html">Analyse de données</a></li>
+                        <li><a href="programmation.html">Programmation</a></li>
+                        <li><a href="bdd.html">Bases de données</a></li>
+                        <li><a href="securite.html">Sécurité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> grand marché banque BCI, Pointe-Noire</li>
+                        <li><i class="fas fa-phone"></i> +242 064 106 521/ 056 465 136</li>
+                        <li><i class="fas fa-envelope"></i> sylvianamakaya@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Groupe La Passerelle. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="legale.html">Mentions légales</a>
+                    <a href="plan.html">Plan du site</a>
+                    <a href="equipe.html" class="active">Notre équipe</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/team-filter.js"></script>
+</body>
+</html>

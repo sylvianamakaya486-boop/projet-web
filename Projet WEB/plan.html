@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan du site - Groupe La Passerelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/GS.ico" alt="Groupe La Passerelle" class="logo-img">
+                <span class="logo-text">Groupe La Passerelle KPRS</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li class="dropdown">
+                    <a href="#">Expertises <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="reseaux.html">Réseaux</a>
+                        <a href="donnee.html">Analyse de données</a>
+                        <a href="programmation.html">Programmation</a>
+                        <a href="bdd.html">Bases de données</a>
+                        <a href="securite.html">Sécurité</a>
+                    </div>
+                </li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-utils">
+                <button id="theme-toggle" class="theme-btn" title="Changer le thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="burger-menu" id="burger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="reseaux.html">Expertise Réseaux</a></li>
+                <li><a href="donnee.html">Expertise Analyse de données</a></li>
+                <li><a href="programmation.html">Expertise Programmation</a></li>
+                <li><a href="bdd.html">Expertise Bases de données</a></li>
+                <li><a href="securite.html">Expertise Sécurité</a></li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="legale.html">Mentions légales</a></li>
+                <li><a href="plan.html" class="active">Plan du site</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Plan du site</h1>
+            <p class="page-subtitle">Naviguez facilement à travers toutes les pages de notre site web</p>
+        </div>
+    </header>
+
+    <section class="section sitemap-section">
+        <div class="container">
+            <div class="sitemap-container">
+                <div class="sitemap-category">
+                    <h2><i class="fas fa-home"></i> Pages principales</h2>
+                    <ul class="sitemap-list">
+                        <li><a href="index.html">Accueil</a> - Page d'accueil et présentation générale</li>
+                        <li><a href="presentation.html">Présentation de l'entreprise</a> - Historique, équipe et valeurs</li>
+                        <li><a href="actualites.html">Actualités</a> - Articles sur les nouvelles technologies</li>
+                        <li><a href="recrutement.html">Recrutement</a> - Offres d'emploi et candidature</li>
+                        <li><a href="contact.html">Contact</a> - Formulaire de contact et coordonnées</li>
+                    </ul>
+                </div>
+                
+                <div class="sitemap-category">
+                    <h2><i class="fas fa-cogs"></i> Expertises techniques</h2>
+                    <ul class="sitemap-list">
+                        <li><a href="reseaux.html">Expertise Réseaux</a> - Installation, configuration et maintenance réseau</li>
+                        <li><a href="donnee.html">Expertise Analyse de données</a> - Statistiques, Big Data, Business Intelligence</li>
+                        <li><a href="programmation.html">Expertise Programmation</a> - Développement web, mobile et logiciel</li>
+                        <li><a href="bdd.html">Expertise Bases de données</a> - Modélisation, administration SQL/NoSQL</li>
+                        <li><a href="securite.html">Expertise Sécurité</a> - Audit, cybersécurité, protection des données</li>
+                    </ul>
+                </div>
+                
+                <div class="sitemap-category">
+                    <h2><i class="fas fa-info-circle"></i> Pages informatives</h2>
+                    <ul class="sitemap-list">
+                        <li><a href="legale.html">Mentions légales</a> - Informations légales et conditions d'utilisation</li>
+                        <li><a href="plan.html">Plan du site</a> - Navigation structurée (cette page)</li>
+                        <li><a href="equipe.html">Notre équipe</a> - Présentation détaillée des collaborateurs</li>
+                    </ul>
+                </div>
+                
+                <div class="sitemap-category">
+                    <h2><i class="fas fa-sitemap"></i> Structure du site</h2>
+                    <div class="sitemap-tree">
+                        <ul>
+                            <li>Accueil (index.html)
+                                <ul>
+                                    <li>Présentation (presentation.html)</li>
+                                    <li>Expertises
+                                        <ul>
+                                            <li>Réseaux (expertise-reseaux.html)</li>
+                                            <li>Analyse de données (expertise-analyse-donnee.html)</li>
+                                            <li>Programmation (expertise-programmation.html)</li>
+                                            <li>Bases de données (expertise-bases-donnee.html)</li>
+                                            <li>Sécurité (expertise-securite.html)</li>
+                                        </ul>
+                                    </li>
+                                    <li>Actualités (actualites.html)</li>
+                                    <li>Recrutement (recrutement.html)</li>
+                                    <li>Contact (contact.html)</li>
+                                    <li>Mentions légales (mentions-legales.html)</li>
+                                    <li>Plan du site (plan-du-site.html)</li>
+                                    <li>Notre équipe (equipe.html)</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="sitemap-category">
+                    <h2><i class="fas fa-search"></i> Recherche sur le site</h2>
+                    <div class="search-sitemap">
+                        <p>Vous ne trouvez pas ce que vous cherchez ? Utilisez la recherche ci-dessous :</p>
+                        <div class="search-box">
+                            <input type="text" id="sitemap-search" placeholder="Rechercher sur le site...">
+                            <button type="button" id="sitemap-search-btn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                        <div id="search-results" class="hidden">
+                            <h3>Résultats de recherche :</h3>
+                            <ul id="results-list"></ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sitemap-category">
+                    <h2><i class="fas fa-download"></i> Ressources</h2>
+                    <div class="sitemap-resources">
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div>
+                                <h3>Brochure entreprise</h3>
+                                <p>Téléchargez notre brochure PDF pour en savoir plus sur nos services.</p>
+                                <a href="#" class="btn btn-secondary btn-small">Télécharger (PDF, 2MB)</a>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <i class="fas fa-file-alt"></i>
+                            <div>
+                                <h3>Politique de confidentialité</h3>
+                                <p>Consultez notre politique complète de protection des données personnelles.</p>
+                                <a href="#" class="btn btn-secondary btn-small">Lire la politique</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sitemap-help">
+                <h3><i class="fas fa-question-circle"></i> Besoin d'aide pour naviguer ?</h3>
+                <p>Si vous éprouvez des difficultés à trouver l'information que vous cherchez, n'hésitez pas à nous contacter directement :</p>
+                <div class="help-actions">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Nous contacter
+                    </a>
+                    <a href="tel:+33123456789" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> Appeler le +242 064 106  521
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Groupe La Passerelle</h3>
+                    <p>Votre partenaire de confiance pour la transformation numérique de votre entreprise.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="presentation.html">Présentation</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Expertises</h3>
+                    <ul>
+                        <li><a href="reseaux.html">Réseaux</a></li>
+                        <li><a href="donnee.html">Analyse de données</a></li>
+                        <li><a href="programmation.html">Programmation</a></li>
+                        <li><a href="bdd.html">Bases de données</a></li>
+                        <li><a href="securite.html">Sécurité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Grand marché banque BCI, Pointe-Noire</li>
+                        <li><i class="fas fa-phone"></i> +242 056 465 136</li>
+                        <li><i class="fas fa-envelope"></i> sylvianamakaya@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Groupe La Passerelle. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="legale.html">Mentions légales</a>
+                    <a href="plan.html" class="active">Plan du site</a>
+                    <a href="#" id="cookie-consent">Politique de cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>

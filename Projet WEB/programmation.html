@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expertise Programmation - Groupe La Passerelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/GS.ico" alt="Groupe La Passerelle" class="logo-img">
+                <span class="logo-text">Groupe La Passerelle KPRS</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li class="dropdown">
+                    <a href="#" class="active">Expertises <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="reseaux.html">Réseaux</a>
+                        <a href="analyse-donnee.html">Analyse de données</a>
+                        <a href="programmation.html" class="active">Programmation</a>
+                        <a href="bdd.html">Bases de données</a>
+                        <a href="securite.html">Sécurité</a>
+                    </div>
+                </li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-utils">
+                <button id="theme-toggle" class="theme-btn" title="Changer le thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="burger-menu" id="burger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="reseaux.html">Expertise Réseaux</a></li>
+                <li><a href="donnee.html">Expertise Analyse de données</a></li>
+                <li><a href="programmation.html" class="active">Expertise Programmation</a></li>
+                <li><a href="bdd.html">Expertise Bases de données</a></li>
+                <li><a href="securite.html">Expertise Sécurité</a></li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="legale.html">Mentions légales</a></li>
+                <li><a href="plane.html">Plan du site</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Expertise Programmation</h1>
+            <p class="page-subtitle">Développement sur mesure pour vos projets web, mobile et logiciel</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="expertise-intro">
+                <div class="expertise-intro-text">
+                    <h2>Solutions logicielles innovantes</h2>
+                    <p>Notre équipe de développeurs expérimentés crée des applications performantes, évolutives et sécurisées qui répondent précisément à vos besoins métiers.</p>
+                    <p>Du prototype au déploiement en production, nous assurons un cycle de développement complet avec des méthodologies agiles pour garantir la qualité et les délais.</p>
+                </div>
+                <div class="expertise-intro-image">
+                    <i class="fas fa-code expertise-main-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services-section">
+        <div class="container">
+            <h2 class="section-title">Nos services de développement</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Développement Web</h3>
+                    <p>Sites vitrines, e-commerce, applications web complexes et solutions SaaS sur mesure.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> React / Vue.js / Angular</li>
+                        <li><i class="fas fa-check"></i> Node.js / PHP / Python</li>
+                        <li><i class="fas fa-check"></i> CMS personnalisés</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Applications Mobiles</h3>
+                    <p>Développement d'applications natives et cross-platform pour iOS et Android.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> iOS (Swift)</li>
+                        <li><i class="fas fa-check"></i> Android (Kotlin)</li>
+                        <li><i class="fas fa-check"></i> React Native / Flutter</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Logiciels Métiers</h3>
+                    <p>Applications desktop sur mesure pour automatiser et optimiser vos processus internes.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Applications Windows/Mac</li>
+                        <li><i class="fas fa-check"></i> Solutions ERP/CRM</li>
+                        <li><i class="fas fa-check"></i> Automatisation de processus</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>APIs & Intégration</h3>
+                    <p>Développement d'APIs RESTful et intégration de systèmes hétérogènes.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> APIs REST/GraphQL</li>
+                        <li><i class="fas fa-check"></i> Microservices</li>
+                        <li><i class="fas fa-check"></i> Webhooks & WebSockets</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>Plateformes de vente en ligne performantes avec gestion complète du catalogue et des commandes.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Shopify / WooCommerce</li>
+                        <li><i class="fas fa-check"></i> Solutions sur mesure</li>
+                        <li><i class="fas fa-check"></i> Paiements sécurisés</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Maintenance & Évolution</h3>
+                    <p>Maintenance corrective et évolutive de vos applications existantes avec support technique.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Correctifs de sécurité</li>
+                        <li><i class="fas fa-check"></i> Mises à jour régulières</li>
+                        <li><i class="fas fa-check"></i> Support technique 24/7</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section technologies-section">
+        <div class="container">
+            <h2 class="section-title">Stack technologique</h2>
+            
+            <div class="technologies-grid">
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <span class="tech-name">JavaScript</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <span class="tech-name">Python</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <span class="tech-name">Java</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-php"></i>
+                    </div>
+                    <span class="tech-name">PHP</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <span class="tech-name">React</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-vuejs"></i>
+                    </div>
+                    <span class="tech-name">Vue.js</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <span class="tech-name">Node.js</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-docker"></i>
+                    </div>
+                    <span class="tech-name">Docker</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section methodology-section">
+        <div class="container">
+            <h2 class="section-title">Notre méthodologie de développement</h2>
+            
+            <div class="methodology-steps">
+                <div class="methodology-step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Analyse des besoins</h3>
+                    <p>Compréhension approfondie de votre projet et définition des spécifications fonctionnelles.</p>
+                </div>
+                
+                <div class="methodology-step">
+                    <div class="step-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>Conception & Prototypage</h3>
+                    <p>Architecture technique, design UX/UI et création de prototypes pour validation.</p>
+                </div>
+                
+                <div class="methodology-step">
+                    <div class="step-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Développement Agile</h3>
+                    <p>Développement itératif avec sprints courts, démonstrations régulières et ajustements.</p>
+                </div>
+                
+                <div class="methodology-step">
+                    <div class="step-icon">
+                        <i class="fas fa-vial"></i>
+                    </div>
+                    <h3>Tests & Qualité</h3>
+                    <p>Tests unitaires, d'intégration et de performance pour garantir la qualité du produit.</p>
+                </div>
+                
+                <div class="methodology-step">
+                    <div class="step-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Déploiement & Formation</h3>
+                    <p>Mise en production, formation des utilisateurs et documentation technique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Un projet de développement en tête ?</h2>
+                <p>Discutons de votre idée et étudions ensemble la meilleure solution technique pour la concrétiser.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Discuter de mon projet</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Groupe La Passerelle</h3>
+                    <p>Votre partenaire de confiance pour la transformation numérique de votre entreprise.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="presentation.html">Présentation</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Expertises</h3>
+                    <ul>
+                        <li><a href="reseaux.html">Réseaux</a></li>
+                        <li><a href="donnee.html">Analyse de données</a></li>
+                        <li><a href="programmation.html" class="active">Programmation</a></li>
+                        <li><a href="bdd.html">Bases de données</a></li>
+                        <li><a href="securite.html">Sécurité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> GRAND MARCHE BANQUE BCI, Pointe-Noire</li>
+                        <li><i class="fas fa-phone"></i> +242 056 465 135</li>
+                        <li><i class="fas fa-envelope"></i> sylvianamakaya@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Groupe La Passerelle. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="legale.html">Mentions légales</a>
+                    <a href="plan.html">Plan du site</a>
+                    <a href="#" id="cookie-consent">Politique de cookies</a>
+                </div>
+            </div
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+</body>
+</html>

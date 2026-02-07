@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expertise Réseaux - Groupe La Passerelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/GS.ico" alt="Groupe La Passerelle" class="logo-img">
+                <span class="logo-text">Groupe La Passerelle KPRS</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li class="dropdown">
+                    <a href="#" class="active">Expertises <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="reseaux.html" class="active">Réseaux</a>
+                        <a href="donnee.html">Analyse de données</a>
+                        <a href="programmation.html">Programmation</a>
+                        <a href="bdd.html">Bases de données</a>
+                        <a href="securite.html">Sécurité</a>
+                    </div>
+                </li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-utils">
+                <button id="theme-toggle" class="theme-btn" title="Changer le thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="burger-menu" id="burger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="reseaux.html" class="active">Expertise Réseaux</a></li>
+                <li><a href="donnee.html">Expertise Analyse de données</a></li>
+                <li><a href="programmation.html">Expertise Programmation</a></li>
+                <li><a href="bdd.html">Expertise Bases de données</a></li>
+                <li><a href="securite.html">Expertise Sécurité</a></li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="legale.html">Mentions légales</a></li>
+                <li><a href="plan.html">Plan du site</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête de page -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Expertise Réseaux</h1>
+            <p class="page-subtitle">Infrastructures performantes et sécurisées pour votre entreprise</p>
+        </div>
+    </header>
+
+    <!-- Section Introduction -->
+    <section class="section">
+        <div class="container">
+            <div class="expertise-intro">
+                <div class="expertise-intro-text">
+                    <h2>Des réseaux robustes pour une connectivité optimale</h2>
+                    <p>Notre équipe d'experts réseau conçoit, déploie et maintient des infrastructures performantes, sécurisées et évolutives adaptées aux besoins spécifiques de votre organisation.</p>
+                    <p>Que vous ayez besoin d'un réseau local performant, d'une infrastructure cloud hybride ou d'une solution de téléphonie IP, nous vous accompagnons à chaque étape.</p>
+                </div>
+                <div class="expertise-intro-image">
+                    <i class="fas fa-network-wired expertise-main-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section class="section services-section">
+        <div class="container">
+            <h2 class="section-title">Nos services réseaux</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Réseaux sans fil</h3>
+                    <p>Déploiement de solutions Wi-Fi professionnelles sécurisées avec couverture optimale et gestion centralisée.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Wi-Fi 6/6E</li>
+                        <li><i class="fas fa-check"></i> Contrôle d'accès</li>
+                        <li><i class="fas fa-check"></i> Analyse de couverture</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Réseaux filaires</h3>
+                    <p>Conception et installation d'infrastructures câblées (cuivre et fibre) avec certifications et tests de performance.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Catégorie 6A/8</li>
+                        <li><i class="fas fa-check"></i> Fibre optique</li>
+                        <li><i class="fas fa-check"></i> Certification complète</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Réseaux cloud</h3>
+                    <p>Intégration d'infrastructures cloud (AWS, Azure, Google Cloud) avec vos systèmes on-premise pour une hybridation réussie.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> VPN sécurisé</li>
+                        <li><i class="fas fa-check"></i> SD-WAN</li>
+                        <li><i class="fas fa-check"></i> Optimisation des coûts</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-phone-volume"></i>
+                    </div>
+                    <h3>Téléphonie IP</h3>
+                    <p>Migration vers la VoIP avec des solutions complètes incluant PABX IP, centres de contact unifiés et visioconférence.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> PABX IP</li>
+                        <li><i class="fas fa-check"></i> Visioconférence</li>
+                        <li><i class="fas fa-check"></i> Centre de contact</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Sécurité réseau</h3>
+                    <p>Protection avancée de vos infrastructures avec firewalls nouvelle génération, détection d'intrusion et segmentation réseau.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Firewalls NGFW</li>
+                        <li><i class="fas fa-check"></i> Détection d'intrusion</li>
+                        <li><i class="fas fa-check"></i> Micro-segmentation</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Services de supervision proactive, dépannage et évolution de vos infrastructures avec différents niveaux de support.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Supervision 24/7</li>
+                        <li><i class="fas fa-check"></i> Contrats de service</li>
+                        <li><i class="fas fa-check"></i> Évolutivité garantie</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Technologies -->
+    <section class="section technologies-section">
+        <div class="container">
+            <h2 class="section-title">Technologies maîtrisées</h2>
+            
+            <div class="technologies-grid">
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-cisco"></i>
+                    </div>
+                    <span class="tech-name">Cisco</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <span class="tech-name">Juniper</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <span class="tech-name">Microsoft</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <span class="tech-name">AWS</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-ubuntu"></i>
+                    </div>
+                    <span class="tech-name">Ubuntu</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-vmware"></i>
+                    </div>
+                    <span class="tech-name">VMware</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fab fa-fort-awesome"></i>
+                    </div>
+                    <span class="tech-name">Fortinet</span>
+                </div>
+                
+                <div class="tech-item">
+                    <div class="tech-logo">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <span class="tech-name">Azure</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Étude de cas -->
+    <section class="section case-study-section">
+        <div class="container">
+            <h2 class="section-title">Cas client</h2>
+            
+            <div class="case-study">
+                <div class="case-study-content">
+                    <h3>Transformation réseau pour un groupe hôtelier international</h3>
+                    <p><strong>Défi :</strong> Moderniser l'infrastructure réseau vieillissante de 45 hôtels répartis dans 12 pays, avec des problématiques de performance, sécurité et maintenance.</p>
+                    <p><strong>Solution :</strong> Nous avons déployé une architecture SD-WAN centralisée avec firewalls nouvelle génération, Wi-Fi 6 haute densité et téléphonie IP unifiée.</p>
+                    <p><strong>Résultats :</strong></p>
+                    <ul class="case-study-results">
+                        <li><i class="fas fa-check-circle"></i> <strong>60% d'amélioration</strong> des performances réseau</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>40% de réduction</strong> des coûts de maintenance</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>99,9% de disponibilité</strong> garantie</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Centralisation</strong> de la gestion des 45 sites</li>
+                    </ul>
+                </div>
+                <div class="case-study-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">60%</div>
+                        <div class="stat-label">Performance améliorée</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">45</div>
+                        <div class="stat-label">Sites déployés</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label">Disponibilité</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CTA -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Besoin d'une expertise réseau ?</h2>
+                <p>Nos experts sont à votre disposition pour étudier votre projet et vous proposer la solution la plus adaptée à vos besoins.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Demander un audit réseau</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Groupe La Passerelle</h3>
+                    <p>Votre partenaire de confiance pour la transformation numérique de votre entreprise.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="presentation.html">Présentation</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Expertises</h3>
+                    <ul>
+                        <li><a href="reseaux.html" class="active">Réseaux</a></li>
+                        <li><a href="donnee.html">Analyse de données</a></li>
+                        <li><a href="programmation.html">Programmation</a></li>
+                        <li><a href="bdd.html">Bases de données</a></li>
+                        <li><a href="securite.html">Sécurité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> grand marché banque BCI, Pointe-Noire</li>
+                        <li><i class="fas fa-phone"></i> +242 064 106 521/ 056 465 136</li>
+                        <li><i class="fas fa-envelope"></i> sylvianamakaya@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Groupe La Passerelle. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="legale.html">Mentions légales</a>
+                    <a href="plan.html">Plan du site</a>
+                    <a href="#" id="cookie-consent">Politique de cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="s/main.js"></script>
+    <script src="js/navigation.js"></script>
+</body>
+</html>

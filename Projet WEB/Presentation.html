@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation - Groupe La Passerelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barre de navigation (identique à l'accueil) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/GS.ico" alt="Groupe La Passerelle" class="logo-img">
+                <span class="logo-text">Groupe La Passerelle KPRS</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html" class="active">Présentation</a></li>
+                <li class="dropdown">
+                    <a href="#">Expertises <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="reseaux.html">Réseaux</a>
+                        <a href="donnee.html">Analyse de données</a>
+                        <a href="programmation.html">Programmation</a>
+                        <a href="bdd.html">Bases de données</a>
+                        <a href="securite.html">Sécurité</a>
+                    </div>
+                </li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-utils">
+                <button id="theme-toggle" class="theme-btn" title="Changer le thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="burger-menu" id="burger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html" class="active">Présentation</a></li>
+                <li><a href="reseaux.html">Expertise Réseaux</a></li>
+                <li><a href="donnee.html">Expertise Analyse de données</a></li>
+                <li><a href="programmation.html">Expertise Programmation</a></li>
+                <li><a href="bdd.html">Expertise Bases de données</a></li>
+                <li><a href="securite.html">Expertise Sécurité</a></li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="legale.html">Mentions légales</a></li>
+                <li><a href="plan.html">Plan du site</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête de page -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Présentation de l'entreprise</h1>
+            <p class="page-subtitle">Découvrez notre histoire, nos valeurs et notre équipe</p>
+        </div>
+    </header>
+
+    <!-- Section Historique -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre histoire</h2>
+                <p class="section-subtitle">Depuis 2010, nous accompagnons la transformation numérique des entreprises</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2010</div>
+                    <div class="timeline-content">
+                        <h3>Création de Groupe La Passerelle</h3>
+                        <p>Fondation de l'entreprise par trois associés passionnés par les technologies émergentes.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2014</div>
+                    <div class="timeline-content">
+                        <h3>Expansion nationale</h3>
+                        <p>Ouverture de deux nouvelles agences à DOLISIE et POINTE-NOIRE pour répondre à la demande croissante.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2018</div>
+                    <div class="timeline-content">
+                        <h3>Certification ISO 9001</h3>
+                        <p>Obtention de la certification qualité, renforçant notre engagement envers l'excellence.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h3>Lancement du département IA</h3>
+                        <p>Création d'une division spécialisée en intelligence artificielle et Big Data.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-content">
+                        <h3>Plus de 100 collaborateurs</h3>
+                        <p>Atteinte d'un effectif de 100 experts, avec une croissance annuelle de 20%.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Valeurs -->
+    <section class="section values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos valeurs</h2>
+                <p class="section-subtitle">Les principes qui guident chacune de nos actions</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Proximité client</h3>
+                    <p>Nous cultivons une relation de confiance avec chaque client, en étant à l'écoute de ses besoins spécifiques.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>Nous restons en veille permanente pour proposer les solutions technologiques les plus adaptées et performantes.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Exigence qualité</h3>
+                    <p>Chaque projet est mené avec rigueur et professionnalisme, garantissant des résultats à la hauteur des attentes.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Collaboration</h3>
+                    <p>Nous travaillons en étroite collaboration avec nos clients, en transparence et dans un esprit d'équipe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Équipe -->
+    <section class="section team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre équipe dirigeante</h2>
+                <p class="section-subtitle">Des leaders expérimentés à la tête de nos expertises</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="Rodilene KENGUE">
+                    </div>
+                    <div class="member-info">
+                        <h3>Rodilene KENGUE</h3>
+                        <p class="member-role">Présidente & Fondatrice</p>
+                        <p class="member-desc">20 ans d'expérience dans le conseil en technologies. Diplômée de l'École Polytechnique.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="OBI-MONKA">
+                    </div>
+                    <div class="member-info">
+                        <h3>OBI-MONKA</h3>
+                        <p class="member-role">Directeur Technique</p>
+                        <p class="member-desc">Expert en architecture systèmes et cloud computing. Ancien CTO d'une scale-up.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/GS.ico" alt="BOULOU lovely">
+                    </div>
+                    <div class="member-info">
+                        <h3>BOULOU lovely</h3>
+                        <p class="member-role">Directrice Innovation</p>
+                        <p class="member-desc">Spécialiste en IA et Big Data. PhD en informatique de l'Université d'ECES CONGO.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="equipe.html" class="btn btn-primary">Voir toute notre équipe</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Chiffres -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Groupe La Passerelle en chiffres</h2>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label">Collaborateurs experts</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Projets réalisés</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">Années d'expérience</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-count="95">0</div>
+                    <div class="stat-label">Clients satisfaits</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (identique à l'accueil) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Groupe La Passerelle</h3>
+                    <p>Votre partenaire de confiance pour la transformation numérique de votre entreprise.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="presentation.html">Présentation</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Expertises</h3>
+                    <ul>
+                        <li><a href="reseaux.html">Réseaux</a></li>
+                        <li><a href="donnee.html">Analyse de données</a></li>
+                        <li><a href="programmation.html">Programmation</a></li>
+                        <li><a href="bdd.html">Bases de données</a></li>
+                        <li><a href="securite.html">Sécurité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> GRAND MARCHE BANQUE BCI, Pointe-Noire</li>
+                        <li><i class="fas fa-phone"></i> +242 064 106 521</li>
+                        <li><i class="fas fa-envelope"></i> sylvianamakaya@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Groupe La Passerelle. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="legale.html">Mentions légales</a>
+                    <a href="plan.html">Plan du site</a>
+                    <a href="#" id="cookie-consent">Politique de cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/counters.js"></script>
+</body>
+</html>

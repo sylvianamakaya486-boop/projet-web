@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualités - Groupe La Passerelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/GS.ico" alt="Groupe La Passerelle" class="logo-img">
+                <span class="logo-text">Groupe La Passerelle KPRS</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li class="dropdown">
+                    <a href="#">Expertises <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="reseaux.html">Réseaux</a>
+                        <a href="donnee.html">Analyse de données</a>
+                        <a href="programmation.html">Programmation</a>
+                        <a href="bdd.html">Bases de données</a>
+                        <a href="securite.html">Sécurité</a>
+                    </div>
+                </li>
+                <li><a href="actualites.html" class="active">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-utils">
+                <button id="theme-toggle" class="theme-btn" title="Changer le thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="burger-menu" id="burger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="reseaux.html">Expertise Réseaux</a></li>
+                <li><a href="donnee.html">Expertise Analyse de données</a></li>
+                <li><a href="programmation.html">Expertise Programmation</a></li>
+                <li><a href="bdd.html">Expertise Bases de données</a></li>
+                <li><a href="securite.html">Expertise Sécurité</a></li>
+                <li><a href="actualites.html" class="active">Actualités</a></li>
+                <li><a href="recrutement.html">Recrutement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="legale.html">Mentions légales</a></li>
+                <li><a href="plan.html">Plan du site</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Actualités</h1>
+            <p class="page-subtitle">Les dernières tendances technologiques et les projets du Groupe La Passerelle</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="news-filters">
+                <button class="filter-btn active" data-filter="all">Toutes les actualités</button>
+                <button class="filter-btn" data-filter="technologie">Technologie</button>
+                <button class="filter-btn" data-filter="entreprise">Entreprise</button>
+                <button class="filter-btn" data-filter="projets">Projets</button>
+                <button class="filter-btn" data-filter="evenements">Événements</button>
+            </div>
+            
+            <div class="news-grid" id="news-container">
+                <!-- Article 1 -->
+                <article class="news-card" data-category="technologie">
+                    <div class="news-image">
+                        <img src="images/GS.ico" alt="IA Generative">
+                        <span class="news-category">Technologie</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 15 février 2026</span>
+                            <span class="news-author"><i class="far fa-user"></i> BOULOU lovely</span>
+                        </div>
+                        <h3 class="news-title">L'IA générative révolutionne le développement logiciel</h3>
+                        <p class="news-excerpt">Les nouveaux outils d'IA générative transforment la façon dont les développeurs écrivent du code, avec des gains de productivité pouvant atteindre 40%.</p>
+                        <a href="#" class="news-read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Article 2 -->
+                <article class="news-card" data-category="projets">
+                    <div class="news-image">
+                        <img src="images/GS.ico" alt="Projet Smart City">
+                        <span class="news-category">Projets</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 10 février 2026</span>
+                            <span class="news-author"><i class="far fa-user"></i> Annelia NDINGOUE</span>
+                        </div>
+                        <h3 class="news-title">Notre projet de Smart City pour la ville de NKAYI</h3>
+                        <p class="news-excerpt">Groupe La Passerelle a été retenu pour développer la plateforme IoT de gestion urbaine intelligente de la ville de Dolisie. Découvrez les détails de ce projet ambitieux.</p>
+                        <a href="#" class="news-read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Article 3 -->
+                <article class="news-card" data-category="entreprise">
+                    <div class="news-image">
+                        <img src="images/GS.ico" alt="Certification ISO">
+                        <span class="news-category">Entreprise</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 5 février 2026</span>
+                            <span class="news-author"><i class="far fa-user"></i> Sylviana PEMBA</span>
+                        </div>
+                        <h3 class="news-title">Renouvellement de notre certification ISO 27001</h3>
+                        <p class="news-excerpt">Le Groupe La Passerelle a obtenu le renouvellement de sa certification ISO 27001, attestant de notre engagement en matière de sécurité de l'information.</p>
+                        <a href="#" class="news-read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Article 4 -->
+                <article class="news-card" data-category="evenements">
+                    <div class="news-image">
+                        <img src="images/GS.ico" alt="Forum IT">
+                        <span class="news-category">Événements</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 1 février 2026</span>
+                            <span class="news-author"><i class="far fa-user"></i> Équipe Communication</span>
+                        </div>
+                        <h3 class="news-title">Retour sur notre participation au Forum IT 2026</h3>
+                        <p class="news-excerpt">Notre équipe était présente au Forum IT 2026 à DOLISIE. Retour sur les tendances technologiques et les rencontres marquantes de cet événement.</p>
+                        <a href="#" class="news-read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Article 5 -->
+                <article class="news-card" data-category="technologie">
+                    <div class="news-image">
+                        <img src="images/GS.ico" alt="Quantum Computing">
+                        <span class="news-category">Technologie</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 25 janvier 2026</span>
+                            <span class="news-author"><i class="far fa-user"></i> Équipe R&D</span>
+                        </div>
+                        <h3 class="news-title">Le computing quantique : perspectives et défis pour l'entreprise</h3>
+                        <p class="news-excerpt">Alors que l'informatique quantique franchit de nouvelles étapes, quelles seront ses applications concrètes pour les entreprises dans les 5 prochaines années ?</p>
+                        <a href="#" class="news-read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Article 6 -->
+                <article class="news-card" data-category="projets">
+                    <div class="news-image">
+                        <img src="images/GS.ico" alt="Migration Cloud">
+                        <span class="news-category">Projets</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 20 janvier 2026</span>
+                            <span class="news-author"><i class="far fa-user"></i> rodilene KENGUE</span>
+                        </div>
+                        <h3 class="news-title">Migration cloud réussie pour un client du secteur bancaire</h3>
+                        <p class="news-excerpt">Nous avons accompagné avec succès une grande banque française dans la migration de ses applications critiques vers une infrastructure cloud hybride.</p>
+                        <a href="#" class="news-read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn btn-secondary" id="load-more-news">Charger plus d'articles</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-container">
+                <div class="newsletter-content">
+                    <h2>Restez informé</h2>
+                    <p>Abonnez-vous à notre newsletter pour recevoir nos dernières actualités et analyses technologiques directement dans votre boîte mail.</p>
+                </div>
+                <div class="newsletter-form">
+                    <form id="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" id="newsletter-email" placeholder="Votre adresse email" required>
+                            <button type="submit" class="btn btn-primary">S'abonner</button>
+                        </div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="newsletter-consent" required>
+                            <label for="newsletter-consent">J'accepte de recevoir la newsletter et je comprends que je peux me désabonner à tout moment.</label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Groupe La Passerelle</h3>
+                    <p>Votre partenaire de confiance pour la transformation numérique de votre entreprise.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="presentation.html">Présentation</a></li>
+                        <li><a href="actualites.html" class="active">Actualités</a></li>
+                        <li><a href="recrutement.html">Recrutement</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Expertises</h3>
+                    <ul>
+                        <li><a href="reseaux.html">Réseaux</a></li>
+                        <li><a href="donnee.html">Analyse de données</a></li>
+                        <li><a href="programmation.html">Programmation</a></li>
+                        <li><a href="bdd.html">Bases de données</a></li>
+                        <li><a href="securite.html">Sécurité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> GRAND MARCHE, BANQUE BCI</li>
+                        <li><i class="fas fa-phone"></i> +242 064 106 521/ +242 056 465 136</li>
+                        <li><i class="fas fa-envelope"></i> sylvianamakaya@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Groupe La Passerelle. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="legale.html">Mentions légales</a>
+                    <a href="plan.html">Plan du site</a>
+                    <a href="#" id="cookie-consent">Politique de cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/filter.js"></script>
+</body>
+</html>
